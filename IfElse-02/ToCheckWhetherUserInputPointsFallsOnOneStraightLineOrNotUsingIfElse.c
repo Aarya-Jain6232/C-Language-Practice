@@ -19,7 +19,7 @@ int main()
      printf("\nAll the three points fall on one straight line");}
      
   else{
-     printf("\nAll the three points does not fall on one straight line");
+     printf("\nAll the three points does not fall on one  straight line");
     }     
    
      return 0;
