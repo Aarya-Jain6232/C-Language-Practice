@@ -14,6 +14,4 @@ int main(){
     }
      printf("The Reverse of the Entered number is :%d",reverse);
       
-      return 0;
-
-}
+      return 0;}
