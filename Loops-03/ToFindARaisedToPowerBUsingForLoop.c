@@ -10,7 +10,6 @@ int main(){
     for(int i=1;i<=b;i++){
         power = power * a;
     }
-    
     printf("%d raise to power %d is :%d",a,b,power);
     return 0;
 }
